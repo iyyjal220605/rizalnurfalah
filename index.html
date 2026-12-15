@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rizal Nurfalah — Portofolio Web &amp; Sistem | EKSIS 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">RN</span>
+        <span>Rizal Nurfalah</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navigasi Utama">
+        <ul class="nav-list" id="nav-links">
+          <li><a href="#projects">Proyek</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#contact">Pesan</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Ganti tema" title="Ganti tema">
+          <i id="theme-icon" class="fa-solid fa-moon"></i>
+        </button>
+        <button id="mobile-toggle" class="icon-btn mobile-only" type="button" aria-label="Buka menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Ringkas & Fungsional -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <p class="kicker">SISTEM INFORMASI &bull; PROGRAM EKSIS 2026</p>
+          <h1>Membangun aplikasi web rapi, alur sistem jelas, dan data terhubung ke cloud.</h1>
+          <p class="hero-lead">
+            Portofolio pengembangan web dan perancangan sistem oleh Rizal Nurfalah—menggabungkan antarmuka responsif, logika JavaScript, serta basis data Supabase yang dideploy ke Vercel.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-solid">Lihat Proyek</a>
+            <a href="#contact" class="btn btn-outline">Kirim Pesan</a>
+          </div>
+        </div>
+
+        <div class="hero-summary">
+          <div class="summary-card">
+            <span class="summary-label">Fokus Utama</span>
+            <strong>Fullstack Web &amp; Analisis Sistem</strong>
+            <p>Menghubungkan kebutuhan operasional sehari-hari dengan struktur kode dan database yang mudah dirawat.</p>
+          </div>
+          <div class="summary-stats">
+            <div class="stat-box">
+              <span class="stat-num">03</span>
+              <span class="stat-desc">Proyek &amp; Studi Kasus</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">100%</span>
+              <span class="stat-desc">Responsif Mobile &amp; Desktop</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek Interaktif (Bisa Difilter & Diklik untuk Detail) -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="kicker">KARYA &amp; STUDI KASUS</p>
+            <h2>Proyek Pilihan</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter proyek">
+            <button type="button" class="filter-btn is-active" data-filter="all">Semua</button>
+            <button type="button" class="filter-btn" data-filter="web">Web &amp; Cloud</button>
+            <button type="button" class="filter-btn" data-filter="system">Sistem &amp; Logika</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="web" data-project-id="portfolio-eksis">
+            <div class="card-head">
+              <span class="badge">EKSIS 2026</span>
+              <span class="card-num">01</span>
+            </div>
+            <h3>Portofolio Web &amp; Guestbook Supabase</h3>
+            <p>
+              Website portofolio interaktif dengan tema terang/gelap tersimpan di browser, validasi formulir, dan penyimpanan pesan pengunjung ke Supabase.
+            </p>
+            <div class="tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Supabase</span>
+              <span>Vercel</span>
+            </div>
+            <button type="button" class="card-action" data-open-project="portfolio-eksis">
+              <span>Lihat Detail Arsitektur</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="system" data-project-id="apparel-workflow">
+            <div class="card-head">
+              <span class="badge">SISTEM INFORMASI</span>
+              <span class="card-num">02</span>
+            </div>
+            <h3>Alur Order &amp; Produksi Custom Apparel</h3>
+            <p>
+              Pemodelan alur pemesanan pakaian custom dan jahit—mencakup pencatatan ukuran, jadwal produksi, hingga pelacakan status pesanan.
+            </p>
+            <div class="tags">
+              <span>Workflow</span>
+              <span>ERD &amp; DFD</span>
+              <span>Database</span>
+            </div>
+            <button type="button" class="card-action" data-open-project="apparel-workflow">
+              <span>Lihat Detail Alur</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="system" data-project-id="trip-planner">
+            <div class="card-head">
+              <span class="badge">UTILITAS WEB</span>
+              <span class="card-num">03</span>
+            </div>
+            <h3>Kalkulator Anggaran &amp; Logistik Perjalanan</h3>
+            <p>
+              Kalkulator interaktif untuk memperkirakan biaya perjalanan, kebutuhan logistik tim, dan pembagian anggaran kegiatan lapangan.
+            </p>
+            <div class="tags">
+              <span>JavaScript</span>
+              <span>DOM Logic</span>
+              <span>Perhitungan</span>
+            </div>
+            <button type="button" class="card-action" data-open-project="trip-planner">
+              <span>Lihat Detail Logika</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="kicker">KOMPETENSI TEKNIS</p>
+            <h2>Keahlian &amp; Perkakas</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Frontend Development</h3>
+            <p>Menyusun struktur semantik, tata letak responsif, serta interaksi halaman yang ringan dan jelas.</p>
+            <ul>
+              <li>HTML5 Semantik &amp; Aksesibilitas</li>
+              <li>CSS3 Grid, Flexbox &amp; Custom Properties</li>
+              <li>Vanilla JavaScript, Fetch &amp; LocalStorage</li>
+            </ul>
+          </div>
+
+          <div class="skill-box">
+            <h3>Database &amp; Cloud Backend</h3>
+            <p>Mengelola penyimpanan data terstruktur serta kebijakan akses dasar untuk aplikasi web modern.</p>
+            <ul>
+              <li>Supabase (PostgreSQL, REST API, RLS)</li>
+              <li>Perancangan Relasi Tabel &amp; Validasi Input</li>
+              <li>Penyamaran Data Sensitif &amp; Sanitasi XSS</li>
+            </ul>
+          </div>
+
+          <div class="skill-box">
+            <h3>Workflow &amp; Analisis Sistem</h3>
+            <p>Menjembatani kebutuhan proses bisnis dengan implementasi teknis dan rilis kode yang terukur.</p>
+            <ul>
+              <li>Git, GitHub &amp; Deployment Otomatis Vercel</li>
+              <li>Pemetaan Alur Proses, DFD &amp; ERD</li>
+              <li>Iterasi Kode &amp; Review Berbantuan AI</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div>
+          <p class="kicker">TENTANG SAYA</p>
+          <h2>Rizal Nurfalah</h2>
+          <p>
+            Mahasiswa Sistem Informasi yang mendalami cara merancang sistem yang masuk akal secara alur data sekaligus praktis saat digunakan.
+          </p>
+          <p>
+            Dalam program EKSIS 2026, saya melatih seluruh siklus pengembangan web: mulai dari struktur HTML, gaya CSS, logika JavaScript, koneksi database Supabase, hingga publikasi ke Vercel.
+          </p>
+        </div>
+
+        <dl class="meta-list">
+          <div class="meta-row">
+            <dt>Program Studi</dt>
+            <dd>Sistem Informasi</dd>
+          </div>
+          <div class="meta-row">
+            <dt>Pelatihan</dt>
+            <dd>EKSIS 2026</dd>
+          </div>
+          <div class="meta-row">
+            <dt>Stack Utama</dt>
+            <dd>HTML, CSS, JavaScript, Supabase, Vercel</dd>
+          </div>
+          <div class="meta-row">
+            <dt>Domisili &amp; Basis</dt>
+            <dd>Jakarta, Bandung &amp; Garut</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Kontak & Buku Tamu -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <p class="kicker">KONTAK &amp; BUKU TAMU</p>
+            <h2>Kirim Pesan</h2>
+          </div>
+        </div>
+
+        <div id="contact-alert" class="alert" style="display: none;" role="alert">
+          <span id="contact-alert-text"></span>
+          <button id="close-alert" class="alert-close" type="button" aria-label="Tutup notifikasi">&times;</button>
+        </div>
+
+        <div class="contact-grid">
+          <form id="contact-form" class="form-card" novalidate>
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" placeholder="Contoh: Andi Sopiandi" required maxlength="100">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@domain.com" required maxlength="100">
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="message">Isi Pesan</label>
+                <span id="char-count" class="char-count">0 / 1000</span>
+              </div>
+              <textarea id="message" name="message" placeholder="Tuliskan pesan atau tanggapan kamu..." rows="4" required maxlength="1000"></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn btn-solid btn-full">Kirim Pesan</button>
+          </form>
+
+          <div class="guestbook-card">
+            <div class="guestbook-head">
+              <h3>Pesan Terbaru</h3>
+              <p>Terhubung ke Supabase. Email disamarkan otomatis untuk privasi.</p>
+            </div>
+            <div class="message-list" id="message-list">
+              <p class="muted-note">Memuat pesan...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Detail Proyek (Berfungsi Penuh Saat Tombol Detail Diklik) -->
+  <div id="project-modal" class="modal-backdrop" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-top">
+        <span id="modal-badge" class="badge">DETAIL PROYEK</span>
+        <button type="button" id="close-modal" class="icon-btn" aria-label="Tutup detail proyek">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <h3 id="modal-title">Judul Proyek</h3>
+      <p id="modal-summary" class="modal-summary"></p>
+      <div class="modal-points-wrap">
+        <h4>Poin Utama Implementasi</h4>
+        <ul id="modal-points" class="modal-points"></ul>
+      </div>
+      <div id="modal-tags" class="tags"></div>
+    </div>
+  </div>
+
+  <!-- Footer dengan Tautan Aktif -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Rizal Nurfalah</strong> &mdash; Portofolio EKSIS 2026
+      </div>
+      <div class="footer-links">
+        <a href="https://instagram.com/iyyjal_" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+          <span>Instagram</span>
+        </a>
+        <a href="mailto:rizalnurfalah.work@gmail.com" aria-label="Email" title="Kirim Email">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
+        </a>
+        <a href="#top" class="top-link">Ke Atas &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
